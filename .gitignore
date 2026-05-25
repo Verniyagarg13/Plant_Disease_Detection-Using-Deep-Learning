@@ -1,0 +1,7 @@
+histories/
+.venv
+*.keras
+*.csv
+/PlantVillage-Dataset/
+.idea
+.DS_Store

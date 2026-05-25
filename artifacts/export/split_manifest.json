@@ -1,0 +1,5 @@
+{
+  "train_csv": "C:\\Users\\tanma\\OneDrive\\Desktop\\PlantDiseaseDetection\\artifacts\\splits\\train.csv",
+  "val_csv": "C:\\Users\\tanma\\OneDrive\\Desktop\\PlantDiseaseDetection\\artifacts\\splits\\val.csv",
+  "test_csv": "C:\\Users\\tanma\\OneDrive\\Desktop\\PlantDiseaseDetection\\artifacts\\splits\\test.csv"
+}
